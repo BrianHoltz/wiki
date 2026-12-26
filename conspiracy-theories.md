@@ -14,7 +14,7 @@ Widely suspected, officially denied, but later confirmed.
 | 1939    | 1939       | 0     | [Gleiwitz incident](https://en.wikipedia.org/wiki/Gleiwitz_incident): German false flag pretext for invading Poland                                                                                         |
 | 1939    | 1939       | 0     | [Shelling of Mainila](https://en.wikipedia.org/wiki/Shelling_of_Mainila): Soviet false flag pretext for invading Finland                                                                                    |
 | 1942    | 1945       | 3     | [Final Solution](https://en.wikipedia.org/wiki/Final_Solution) to the Jewish Question                                                                                                                       |
-| 1947    | 1994       | 47    | [Project Mogul](https://en.wikipedia.org/wiki/Project_Mogul): balloons to detect Soviet nuclear tests (1 crashed at Roswell)                                                                                |
+| 1947    | 1994       | 47    | [Project Mogul](https://en.wikipedia.org/wiki/Project_Mogul): the 1947 weather-balloon account omitted the classified mission to detect Soviet nuclear tests; the Air Force identified Mogul as the [most likely source of the Roswell debris](https://www.govinfo.gov/content/pkg/GAOREPORTS-NSIAD-95-187/html/GAOREPORTS-NSIAD-95-187.htm) in 1994 |
 | 1948    | 1948       | 0     | [Lyndon Johnson Texas Senate election fraud](https://en.wikipedia.org/wiki/1948_United_States_Senate_election_in_Texas)                                                                                     |
 | 1953    | 1977       | 24    | [Operation Mockingbird](https://en.wikipedia.org/wiki/Operation_Mockingbird): CIA influence on U.S. media                                                                                                   |
 | 1953    | 2013       | 60    | [CIA false flag coup in Iran](https://en.wikipedia.org/wiki/1953_Iranian_coup_d%27%C3%A9tat)                                                                                                                |
@@ -46,10 +46,11 @@ Not widely suspected beforehand but later exposed.
 | 1943    | 1972       | 29    | [Colossus computer](https://en.wikipedia.org/wiki/Colossus_computer) used to decrypt German ciphers                                                                              |
 | 1943    | 1987       | 44    | [Venona project](https://en.wikipedia.org/wiki/Venona_project): U.S. decryption of Soviet communications                                                                         |
 | 1953    | 1975       | 22    | [MKUltra brainwashing](https://en.wikipedia.org/wiki/MKUltra)                                                                                                                    |
+| 1958    | 1992       | 34    | [Project Greek Island](https://en.wikipedia.org/wiki/Project_Greek_Island): secret Cold War relocation bunker for the U.S. Congress at The Greenbrier in West Virginia |
 | 1959    | 1975       | 16    | [Family Jewels](https://en.wikipedia.org/wiki/Family_Jewels_%28Central_Intelligence_Agency%29) - CIA assassination plots                                                         |
 | 1962    | 1997       | 35    | [Operation_Northwoods](https://en.wikipedia.org/wiki/Operation_Northwoods): rejected false flag against Cuba                                                                     |
 | 1966    | 1976       | 10    | [Operation Snow White](https://en.wikipedia.org/wiki/Operation_Snow_White) Scientology Operation to infiltrate U.S. govt                                                         |
-| 1968    | 1975       | 8     | [Project Azorian](https://en.wikipedia.org/wiki/Project_Azorian) - U.S. retrieves sunken Soviet submarine                                                                        |
+| 1968    | 1975       | 7     | [Project Azorian](https://nsarchive2.gwu.edu/nukevault/ebb305/): the CIA recovered part of a Soviet submarine in 1974 under the cover of [deep-sea manganese mining aboard the Hughes Glomar Explorer](https://www.cia.gov/legacy/museum/exhibit/project-azorian/); the press exposed the operation in 1975 |
 | 1971    | 1984       | 13    | [Operation Ivy Bells](https://en.wikipedia.org/wiki/Operation_Ivy_Bells) - U.S. taps Soviet undersea cables                                                                      |
 | 1981    | 1986       | 5     | [Iran-Contra](https://en.wikipedia.org/wiki/Iran%E2%80%93Contra_affair) illegal arms sales                                                                                       |
 | 1982    | 1983       | 1     | [1982 Illinois gubernatorial election](https://en.wikipedia.org/wiki/1982_Illinois_elections#Convictions_for_fraud) - 100K fraudulent Democrat votes in Chicago, 58 convictions  |
@@ -67,7 +68,7 @@ Not widely suspected beforehand but later exposed.
 | 1943    | 1946       | 3     | [proximity fuse](https://en.wikipedia.org/wiki/Proximity_fuze)                                                                    |
 | 1941    | 1945       | 4     | [Manhattan Project](https://en.wikipedia.org/wiki/Manhattan_Project)                                                              |
 | 1941    | 1952       | 11    | [Thermonuclear bomb](https://en.wikipedia.org/wiki/Thermonuclear_weapon)                                                          |
-| 1955    | 1960       | 5     | [U-2 spy plane](https://en.wikipedia.org/wiki/Lockheed_U-2)                                                                       |
+| 1955    | 1960       | 5     | [U-2 spy plane](https://en.wikipedia.org/wiki/Lockheed_U-2): after the 1960 shootdown, the U.S. claimed it had lost a [weather-research plane over Turkey](https://history.state.gov/historicaldocuments/frus1958-60v10p1/d147); the Soviets revealed they had the pilot alive |
 | 1959    | 1978       | 21    | [CORONA/KEYHOLE spy satellites](https://en.wikipedia.org/wiki/CORONA_%28satellite%29)                                             |
 | 1962    | 1964       | 2     | [A-12/SR-71 spy plane](https://en.wikipedia.org/wiki/Lockheed_A-12)                                                               |
 | 1962    | 1977       | 15    | [neutron bomb](https://en.wikipedia.org/wiki/Neutron_bomb)                                                                        |
@@ -75,10 +76,6 @@ Not widely suspected beforehand but later exposed.
 | 1978    | 1988       | 10    | [F-117 stealth attack fighter](https://en.wikipedia.org/wiki/Lockheed_F-117_Nighthawk)                                            |
 | 1981    | 1988       | 7     | [B-2 stealth bomber](https://en.wikipedia.org/wiki/Northrop_B-2_Spirit)                                                           |
 | 1985    | 2004       | 19    | [Printer tracking dots](https://en.wikipedia.org/wiki/Printer_tracking_dots)                                                      |
-
-## Exposed Disinformation Campaigns
-
-* WW2 radar - carrots
 
 ## Unconfirmed Conspiracies
 
