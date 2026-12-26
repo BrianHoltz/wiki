@@ -26,9 +26,9 @@ Widely suspected, officially denied, but later confirmed.
 | 1966    | 1969       | 3     | [Israeli nuclear weapons program](https://en.wikipedia.org/wiki/Nuclear_weapons_and_Israel#1963_standoff_between_Israel_and_United_States)                                                                  |
 | 1972    | 1974       | 2     | [CIA cover-up](https://en.wikipedia.org/wiki/Watergate_scandal) of White House-ordered DNC break-in                                                                                                         |
 | 1972    | 2005       | 33    | [Deep Throat](https://en.wikipedia.org/wiki/Deep_Throat_%28Watergate%29) Watergate informant                                                                                                                |
-| 1975    | 2008       | 32    | [Madoff Ponzi scheme](https://en.wikipedia.org/wiki/Madoff_investment_scandal)                                                                                                                              |
+| 1975    | 2008       | 33    | [Madoff Ponzi scheme](https://en.wikipedia.org/wiki/Madoff_investment_scandal)                                                                                                                              |
 | 1977    | 2002       | 25    | [North Korean abductions of Japanese citizens](https://en.wikipedia.org/wiki/North_Korean_abductions_of_Japanese_citizens)                                                                                  |
-| 1991    | 1998       | 7     | [Bill Clinton sexual harrassment](https://en.wikipedia.org/wiki/Bill_Clinton_sexual_assault_and_misconduct_allegations)                                                                                     |
+| 1991    | 1998       | 7     | [Bill Clinton sexual harassment](https://en.wikipedia.org/wiki/Bill_Clinton_sexual_assault_and_misconduct_allegations)                                                                                     |
 | 1999    | 2006       | 7     | [Russian apartment bombings](https://en.wikipedia.org/wiki/1999_Russian_apartment_bombings): false flag for war with Chechnya                                                                               |
 
 ## Exposed Untheorized Conspiracies
@@ -54,7 +54,6 @@ Not widely suspected beforehand but later exposed.
 | 1971    | 1984       | 13    | [Operation Ivy Bells](https://en.wikipedia.org/wiki/Operation_Ivy_Bells) - U.S. taps Soviet undersea cables                                                                      |
 | 1981    | 1986       | 5     | [Iran-Contra](https://en.wikipedia.org/wiki/Iran%E2%80%93Contra_affair) illegal arms sales                                                                                       |
 | 1982    | 1983       | 1     | [1982 Illinois gubernatorial election](https://en.wikipedia.org/wiki/1982_Illinois_elections#Convictions_for_fraud) - 100K fraudulent Democrat votes in Chicago, 58 convictions  |
-| 1985    | 2004       | 19    | [Printer tracking dots](https://en.wikipedia.org/wiki/Printer_tracking_dots)                                                                                                     |
 | 2004    | 2005       | 1     | [NY Times delays exposing warrantless wiretapping](https://www.npr.org/transcripts/312486719) until after 2004 election                                                          |
 | 2007    | 2013       | 6     | [PRISM](https://en.wikipedia.org/wiki/PRISM_%28surveillance_program%29), [XKeyscore](https://en.wikipedia.org/wiki/XKeyscore), etc. - internet & telecommunications surveillance |
 
@@ -69,7 +68,7 @@ Not widely suspected beforehand but later exposed.
 | 1941    | 1945       | 4     | [Manhattan Project](https://en.wikipedia.org/wiki/Manhattan_Project)                                                              |
 | 1941    | 1952       | 11    | [Thermonuclear bomb](https://en.wikipedia.org/wiki/Thermonuclear_weapon)                                                          |
 | 1955    | 1960       | 5     | [U-2 spy plane](https://en.wikipedia.org/wiki/Lockheed_U-2): after the 1960 shootdown, the U.S. claimed it had lost a [weather-research plane over Turkey](https://history.state.gov/historicaldocuments/frus1958-60v10p1/d147); the Soviets revealed they had the pilot alive |
-| 1959    | 1978       | 21    | [CORONA/KEYHOLE spy satellites](https://en.wikipedia.org/wiki/CORONA_%28satellite%29)                                             |
+| 1959    | 1978       | 19    | [CORONA/KEYHOLE spy satellites](https://en.wikipedia.org/wiki/CORONA_%28satellite%29)                                             |
 | 1962    | 1964       | 2     | [A-12/SR-71 spy plane](https://en.wikipedia.org/wiki/Lockheed_A-12)                                                               |
 | 1962    | 1977       | 15    | [neutron bomb](https://en.wikipedia.org/wiki/Neutron_bomb)                                                                        |
 | 1973    | 1977       | 4     | [public key cryptography](https://en.wikipedia.org/wiki/RSA_%28cryptosystem%29) was secretly invented 4yrs earlier by the UK govt |
@@ -87,7 +86,7 @@ Widely suspected, long denied, never confirmed.
   * [Khazars](https://en.wikipedia.org/wiki/Khazar_hypothesis_of_Ashkenazi_ancestry)
   * [Rothschilds](https://en.wikipedia.org/wiki/Rothschild_family#Conspiracy_theories)
   * [Elders of Zion](https://en.wikipedia.org/wiki/The_Protocols_of_the_Elders_of_Zion)
-  * [Commitee of 300](https://en.wikipedia.org/wiki/Committee_of_300)
+  * [Committee of 300](https://en.wikipedia.org/wiki/Committee_of_300)
   * [New World Order](https://en.wikipedia.org/wiki/New_World_Order_conspiracy_theory)
   * [Bilderberg Group](https://en.wikipedia.org/wiki/Bilderberg_Meeting#Conspiracy_theories)
   * [Trilateral Commission](https://en.wikipedia.org/wiki/Trilateral_Commission#Conspiracy_theories_involving_the_Trilateral_Commission)
@@ -118,7 +117,7 @@ Widely suspected, long denied, never confirmed.
 
 ## Plain-Sight Conspiracies
 
-Alleged conspiracies for which the actions and actors are well-known but their secret motives and coordination is alleged.
+Alleged conspiracies for which the actions and actors are well-known but their secret motives and coordination are alleged.
 
 * 2020 COVID vaccines were questioned and delayed until Trump lost the election
 * 2020 U.S. media systematically downplayed Hunter Biden laptop and Tara Reade sexual assault stories
@@ -131,7 +130,7 @@ Alleged conspiracies for which the actions and actors are well-known but their s
 | 1963 | [RSG-6 documents](https://en.wikipedia.org/wiki/Spies_for_Peace)                                                  | steal    | Spies for Peace     | pamphlet           | UK plans for post‑nuclear‑war governance                            |
 | 1971 | [FBI office](https://en.wikipedia.org/wiki/Citizens%27_Commission_to_Investigate_the_FBI)                         | steal    | Citizens Commission | WaPo               | COINTELPRO illegal surveillance                                       |
 | 1971 | [Pentagon Papers](https://en.wikipedia.org/wiki/Pentagon_Papers)                                                  | leak     | Ellsberg            | NY Times           | US deception in Vietnam War                                           |
-| 1972 | [Watergate coverup](https://en.wikipedia.org/wiki/Deep_Throat_%28Watergate%29)                                    | leak     | Felt                | WaPo               | White House connection & cover‑up, "follow th e money"               |
+| 1972 | [Watergate coverup](https://en.wikipedia.org/wiki/Deep_Throat_%28Watergate%29)                                    | leak     | Felt                | WaPo               | White House connection & cover‑up, "follow the money"               |
 | 1972 | [Tuskegee syphilis study](https://en.wikipedia.org/wiki/Tuskegee_Syphilis_Study)                                  | disclose | Buxton              | AP                 | USPHS syphilis experiments on 400 Blacks                              |
 | 1973 | [White House tapes](https://en.wikipedia.org/wiki/Nixon_White_House_tapes)                                        | disclose | Butterfield         | Senate             | Nixon recording system                                                |
 | 1975 | [U.S. Intelligence abuses](https://en.wikipedia.org/wiki/Church_Committee)                                        | disclose | Church              | Senate             | MKUltra, COINTELPRO, SHAMROCK, Mockingbird, Family Jewels, Chile coup |
@@ -158,9 +157,9 @@ Alleged conspiracies for which the actions and actors are well-known but their s
 | 2016 | [Podesta emails](https://en.wikipedia.org/wiki/Podesta_emails)                                                    | hack     | GRU                 | WikiLeaks          | Clinton campaign communications                                       |
 | 2016 | [Soros, NATO emails](https://en.wikipedia.org/wiki/DCLeaks)                                                       | hack     | GRU                 | DCLeaks            | Soros Foundation, NATO general, Sen. McCain                           |
 | 2016 | [DNC emails](https://en.wikipedia.org/wiki/2016_Democratic_National_Committee_email_leak)                         | hack     | GRU                 | DCLeaks            | DNC bias against Sanders, etc.                                        |
-| 2016 | [Pegasus phone spyware](https://en.wikipedia.org/wiki/Pegasus_%28spyware%29)                                      | leak     | Mansoor             | Citizen Lab        | Israeili spyware targets activists & journalists                      |
+| 2016 | [Pegasus phone spyware](https://en.wikipedia.org/wiki/Pegasus_%28spyware%29)                                      | leak     | Mansoor             | Citizen Lab        | Israeli spyware targets activists & journalists                      |
 | 2017 | [Vault 7](https://en.wikipedia.org/wiki/Vault_7)                                                                  | leak     | Schulte             | WikiLeaks          | CIA cyber‑weapon tooling and capabilities                            |
-| 2017 | [China Cables](https://en.wikipedia.org/wiki/China_Cables)                                                        | leak     | Uyghers             | ICIJ               | Xinjiang mass detention and surveillance operations                   |
+| 2017 | [China Cables](https://en.wikipedia.org/wiki/China_Cables)                                                        | leak     | Uyghurs             | ICIJ               | Xinjiang mass detention and surveillance operations                   |
 | 2017 | [Russia election interference](https://en.wikipedia.org/wiki/Reality_Winner)                                      | leak     | Winner              | Intercept          | NSA report on Russian hacking of US voting systems                    |
 | 2017 | [Paradise Papers](https://en.wikipedia.org/wiki/Paradise_Papers)                                                  | leak     | ?                   | ICIJ               | Offshore tax arrangements of corporations and individuals             |
 | 2018 | [Cambridge Analytica data](https://en.wikipedia.org/wiki/Christopher_Wylie)                                       | disclose | Wylie               | Guardian           | Facebook data harvesting and political ad targeting                   |
@@ -169,7 +168,7 @@ Alleged conspiracies for which the actions and actors are well-known but their s
 | 2021 | [Facebook Files](https://en.wikipedia.org/wiki/Frances_Haugen)                                                    | disclose | Haugen              | WSJ                | FB research on harm to teens and VIP exemptions                       |
 | 2021 | [Pandora Papers](https://en.wikipedia.org/wiki/Pandora_Papers)                                                    | leak     | ?                   | ICIJ               | Offshore secret holdings of world leaders                             |
 | 2022 | [Conti ransomware](https://en.wikipedia.org/wiki/Conti_%28ransomware%29)                                          | leak     | anonymous Ukrainian | Twitter            | Conti's operations and pro‑Russia statements                         |
-| 2022 | [FTX documents](https://en.wikipedia.org/wiki/FTX)                                                                | leak     | ?                   | Coindesk           | $100M in illegal contributins to Ds & Rs                              |
+| 2022 | [FTX documents](https://en.wikipedia.org/wiki/FTX)                                                                | leak     | ?                   | Coindesk           | $100M in illegal contributions to Ds & Rs                              |
 | 2022 | [Twitter Files](https://en.wikipedia.org/wiki/Twitter_Files)                                                      | leak     | Musk                | Substack           | Content‑moderation decisions, agency coordination                    |
 
 ## Alleged Sudden Revelations
@@ -177,15 +176,15 @@ Alleged conspiracies for which the actions and actors are well-known but their s
 These are high‑impact alleged revelations presented as insider disclosures, leaked documents, or named whistleblower testimony but which mainstream consensus treats as non‑credible or unverified. Entries are limited to cases that rely on a named leaker/informant, leaked documents, or claimed direct evidence.
 
 * 1903 [The Protocols of the Elders of Zion](https://en.wikipedia.org/wiki/The_Protocols_of_the_Elders_of_Zion) Jewish global plans
+* 1950 [**The Hottel Memo**](https://vault.fbi.gov/UFO/UFO%20Part%201%20of%205/view): This **actual declassified FBI memo**, publicly available in the FBI Vault, describes the alleged recovery of three crashed flying saucers and "alien bodies" in New Mexico.
 * 1984 [Majestic 12 (MJ‑12)](https://en.wikipedia.org/wiki/Majestic_12) government committee to deal with aliens
 * 1989 [Bob Lazar S‑4 claims](https://en.wikipedia.org/wiki/Bob_Lazar) worked on flying saucers at area 51
 * 1996 [Robert Salas](https://en.wikipedia.org/wiki/Robert_Salas) realized 25 years later that the 1967 Malmstrom ICBM shutdown was caused by aliens
 * 1997 [Philip J. Corso – "The Day After Roswell"](https://en.wikipedia.org/wiki/Philip_J._Corso) saw an alien body while reverse engineering Roswell UFO
+* 1997 [**Frank Kaufmann Roswell Eyewitness**](https://archive.seattletimes.com/archive/19970630/2547188/after-years-of-silence-roswell-witness-speaks-out): **Frank Kaufmann**, a named person and a former **civilian member of the 509th Bomb Group staff at Roswell**, came forward as an **eyewitness** who claimed to have personally seen the wreckage of the crashed craft and the dead alien bodies.
 * 2016 [Pizzagate](https://en.wikipedia.org/wiki/Pizzagate) says the leaked Podesta emails encode revelations of a child-abuse Cabal
 * 2017 [QAnon ("Q" drops)](https://en.wikipedia.org/wiki/QAnon) reported that Hillary Clinton has been arrested as the Storm takes down the Cabal
 * 2023 [David Grusch](https://en.wikipedia.org/wiki/David_Grusch) says government possesses crashed UFOs and alien "biologics"
-* 1950 [**The Hottel Memo**](https://vault.fbi.gov/UFO/UFO%20Part%201%20of%205/view): This **actual declassified FBI memo**, publicly available in the FBI Vault, describes the alleged recovery of three crashed flying saucers and "alien bodies" in New Mexico.
-* 1997 [**Frank Kaufmann Roswell Eyewitness**](https://archive.seattletimes.com/archive/19970630/2547188/after-years-of-silence-roswell-witness-speaks-out): **Frank Kaufmann**, a named person and a former **civilian member of the 509th Bomb Group staff at Roswell**, came forward as an **eyewitness** who claimed to have personally seen the wreckage of the crashed craft and the dead alien bodies.
 
 
 ## Formerly Disbelieved Phenomena
