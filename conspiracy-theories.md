@@ -158,7 +158,9 @@ Widely suspected, long denied, never confirmed.
 | 2017 | [Pentagon UFO study](https://en.wikipedia.org/wiki/Advanced_Aerospace_Threat_Identification_Program)              | disclose | Cooper, Blumenthal, Kean | NY Times           | Revealed a previously undisclosed Pentagon study reported as AATIP    |
 | 2018 | [Cambridge Analytica data](https://en.wikipedia.org/wiki/Christopher_Wylie)                                       | disclose | Wylie                    | Guardian           | Facebook data harvesting and political ad targeting                   |
 | 2019 | [Drone Papers](https://en.wikipedia.org/wiki/Daniel_Hale)                                                         | leak     | Hale                     | Intercept          | Drone targeting and civilian casualties                               |
+| 2020 | [Navy UFO videos](https://en.wikipedia.org/wiki/Pentagon_UFO_videos) | disclose | Pentagon | DoD | Officially released three previously circulated Navy recordings: FLIR1, GIMBAL, and GOFAST |
 | 2020 | [BlueLeaks data](https://en.wikipedia.org/wiki/BlueLeaks)                                                         | hack     | Anonymous                | DDoSecrets         | Law‑enforcement surveillance and misconduct                          |
+| 2021 | [U.S. intelligence UFO assessment](https://archive.dni.gov/files/ODNI/documents/assessments/Prelimary-Assessment-UAP-20210625.pdf) | disclose | ODNI | public report | Cataloged 144 reports from U.S. government sources; identified just one object with high confidence |
 | 2021 | [Facebook Files](https://en.wikipedia.org/wiki/Frances_Haugen)                                                    | disclose | Haugen                   | WSJ                | FB research on harm to teens and VIP exemptions                       |
 | 2021 | [Pandora Papers](https://en.wikipedia.org/wiki/Pandora_Papers)                                                    | leak     | ?                        | ICIJ               | Offshore secret holdings of world leaders                             |
 | 2022 | [Conti ransomware](https://en.wikipedia.org/wiki/Conti_%28ransomware%29)                                          | leak     | anonymous Ukrainian      | Twitter            | Conti's operations and pro‑Russia statements                         |
@@ -169,15 +171,17 @@ Widely suspected, long denied, never confirmed.
 
 These are high‑impact alleged revelations presented as insider disclosures, leaked documents, or named whistleblower testimony but which mainstream consensus treats as non‑credible or unverified. Entries are limited to cases that rely on a named leaker/informant, leaked documents, or claimed direct evidence.
 
-* 1903 [The Protocols of the Elders of Zion](https://en.wikipedia.org/wiki/The_Protocols_of_the_Elders_of_Zion) Jewish global plans
+* 1903 [Protocols of the Elders of Zion](https://encyclopedia.ushmm.org/content/en/article/protocols-of-the-elders-of-zion) antisemitic forgery purporting to document a Jewish plot for world domination
 * 1950 [FBI's Guy Hottel memo](https://vault.fbi.gov/hottel_guy/Guy%20Hottel%20Part%2001%20%28Final%29/view) secondhand report of three recovered flying saucers and their occupants in New Mexico; FBI did not investigate
 * 1984 [Majestic 12 (MJ‑12)](https://en.wikipedia.org/wiki/Majestic_12) government committee to deal with aliens
 * 1989 [Bob Lazar](https://en.wikipedia.org/wiki/Bob_Lazar) claims he worked on flying saucers at area 51
 * 1996 [Robert Salas](https://en.wikipedia.org/wiki/Robert_Salas) realized 25 years later that the 1967 Malmstrom ICBM shutdown was caused by aliens
 * 1997 [Philip J. Corso – "The Day After Roswell"](https://en.wikipedia.org/wiki/Philip_J._Corso) claims he saw an alien body while reverse engineering a Roswell UFO
+* 2007 [Kean and James Fox's UFO press conference](https://www.newyorker.com/magazine/2021/05/10/how-the-pentagon-started-taking-ufos-seriously) put pilots on record, including Parviz Jafari on the 1976 Tehran intercept and Ray Bowyer on two unidentified objects near Alderney
 * 2016 [Pizzagate](https://en.wikipedia.org/wiki/Pizzagate) says the leaked Podesta emails encode revelations of a child-abuse cabal
 * 2017 [QAnon](https://en.wikipedia.org/wiki/QAnon) reported that Hillary Clinton has been arrested as the Storm takes down the Cabal
 * 2017 [New York Times](https://www.nytimes.com/2017/12/16/us/politics/pentagon-program-ufo-harry-reid.html) revealed the "AATIP" Pentagon UFO study and published Navy videos of UAPs
+* 2020 [Leslie Kean and Ralph Blumenthal](https://www.newyorker.com/magazine/2021/05/10/how-the-pentagon-started-taking-ufos-seriously) reported briefing slides referring to off-world vehicles and crash retrievals; the slides did not establish that any such vehicles were recovered
 * 2023 [David Grusch](https://oversight.house.gov/hearing/unidentified-anomalous-phenomena-implications-on-national-security-public-safety-and-government-transparency/) alleged a secret crash-retrieval and reverse-engineering program, involving "nonhuman biologics"
 
 ## Formerly Disbelieved Phenomena
