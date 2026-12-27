@@ -107,10 +107,11 @@ While his Air Force service is verified, his official job was **Surgical Technol
 
 ### Eric Davis
 
-* [1990s–Present](https://www.baylor.edu/casper/index.php?id=935661) **Astrophysicist**, contractor for AATIP and NIDS. Author of the "Wilson-Davis Notes."
-* [2020](https://www.nytimes.com/2020/07/23/us/politics/pentagon-ufo-harry-reid-navy.html) 1st reported claims in the *NYT* that he gave a classified briefing about "off-world vehicles not made on this earth."
+* [1990s–Present](https://www.baylor.edu/casper/index.php?id=935661) **Astrophysicist**, contractor for AATIP and NIDS.
+* [2019](https://richarddolanmembers.com/davis-wilson-memo/article-ufo-leak-of-the-century-richard-dolan-analyzes-the-admiral-wilson-leak/) The [Wilson-Davis notes](https://docs.house.gov/meetings/IG/IG05/20220517/114761/HHRG-117-IG05-20220517-SD001.pdf) surface online, purporting to record a 2002 conversation in which retired Adm. Thomas Wilson says a defense contractor denied him access in 1997 but told him it was reverse-engineering an intact craft it believed was nonhuman.
+* [2020](https://www.nytimes.com/2020/07/23/us/politics/pentagon-ufo-harry-reid-navy.html) told the *NYT* he gave a classified briefing about "off-world vehicles not made on this earth."
 * [The Age of Disclosure (2025)](https://www.metacritic.com/movie/the-age-of-disclosure/): Reaffirms the reality of the crash retrieval program.
-* Davis is a verified physicist. His most explosive claims (the Wilson memo) are hearsay (notes from a conversation with Admiral Wilson), but he claims to have been briefed on the program directly.
+* Rep. Mike Gallagher [submitted the notes for the record in 2022](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=114761). That did not authenticate them; the craft claim is secondhand even in the notes.
 
 ### Christopher Mellon
 
