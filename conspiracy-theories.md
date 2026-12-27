@@ -169,7 +169,7 @@ Widely suspected, long denied, never confirmed.
 These are high‑impact alleged revelations presented as insider disclosures, leaked documents, or named whistleblower testimony but which mainstream consensus treats as non‑credible or unverified. Entries are limited to cases that rely on a named leaker/informant, leaked documents, or claimed direct evidence.
 
 * 1903 [The Protocols of the Elders of Zion](https://en.wikipedia.org/wiki/The_Protocols_of_the_Elders_of_Zion) Jewish global plans
-* 1950 [The Hottel Memo](https://vault.fbi.gov/UFO/UFO%20Part%201%20of%205/view): This actual declassified FBI memo, publicly available in the FBI Vault, describes the alleged recovery of three crashed flying saucers and "alien bodies" in New Mexico.
+* 1950 [Guy Hottel memo](https://vault.fbi.gov/hottel_guy/Guy%20Hottel%20Part%2001%20%28Final%29/view) relays a secondhand claim that three flying saucers and their occupants were recovered in New Mexico. The FBI did not investigate the claim.
 * 1984 [Majestic 12 (MJ‑12)](https://en.wikipedia.org/wiki/Majestic_12) government committee to deal with aliens
 * 1989 [Bob Lazar S‑4 claims](https://en.wikipedia.org/wiki/Bob_Lazar) he worked on flying saucers at area 51
 * 1996 [Robert Salas](https://en.wikipedia.org/wiki/Robert_Salas) realized 25 years later that the 1967 Malmstrom ICBM shutdown was caused by aliens
