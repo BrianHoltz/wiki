@@ -169,12 +169,12 @@ Widely suspected, long denied, never confirmed.
 These are high‑impact alleged revelations presented as insider disclosures, leaked documents, or named whistleblower testimony but which mainstream consensus treats as non‑credible or unverified. Entries are limited to cases that rely on a named leaker/informant, leaked documents, or claimed direct evidence.
 
 * 1903 [The Protocols of the Elders of Zion](https://en.wikipedia.org/wiki/The_Protocols_of_the_Elders_of_Zion) Jewish global plans
-* 1950 [FBI's Guy Hottel memo](https://vault.fbi.gov/hottel_guy/Guy%20Hottel%20Part%2001%20%28Final%29/view) relays an uninvestigated secondhand claim that three flying saucers and their occupants were recovered in New Mexico.
+* 1950 [FBI's Guy Hottel memo](https://vault.fbi.gov/hottel_guy/Guy%20Hottel%20Part%2001%20%28Final%29/view) secondhand report of three recovered flying saucers and their occupants in New Mexico; FBI did not investigate
 * 1984 [Majestic 12 (MJ‑12)](https://en.wikipedia.org/wiki/Majestic_12) government committee to deal with aliens
 * 1989 [Bob Lazar](https://en.wikipedia.org/wiki/Bob_Lazar) claims he worked on flying saucers at area 51
 * 1996 [Robert Salas](https://en.wikipedia.org/wiki/Robert_Salas) realized 25 years later that the 1967 Malmstrom ICBM shutdown was caused by aliens
 * 1997 [Philip J. Corso – "The Day After Roswell"](https://en.wikipedia.org/wiki/Philip_J._Corso) claims he saw an alien body while reverse engineering a Roswell UFO
-* 1997 [Frank Kaufmann](https://archive.seattletimes.com/archive/19970630/2547188/after-years-of-silence-roswell-witness-speaks-out), a former civilian member of the 509th Bomb Group staff at Roswell, came forward as an eyewitness who claimed to have personally seen the wreckage of the crashed craft and the dead alien bodies.
+* 1997 [Frank Kaufmann](https://archive.seattletimes.com/archive/19970630/2547188/after-years-of-silence-roswell-witness-speaks-out) claimed he saw wreckage and alien bodies at Roswell; [investigator Kevin Randle later reported](https://kevinrandle.blogspot.com/2005/04/roswell-witnesses.html) that Kaufmann forged records of his military experience
 * 2016 [Pizzagate](https://en.wikipedia.org/wiki/Pizzagate) says the leaked Podesta emails encode revelations of a child-abuse cabal
 * 2017 [QAnon](https://en.wikipedia.org/wiki/QAnon) reported that Hillary Clinton has been arrested as the Storm takes down the Cabal
 * 2023 [David Grusch](https://en.wikipedia.org/wiki/David_Grusch) says government possesses crashed UFOs and alien "biologics"
