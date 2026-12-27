@@ -172,11 +172,11 @@ Widely suspected, long denied, never confirmed.
 These are high‑impact alleged revelations presented as insider disclosures, leaked documents, or named whistleblower testimony but which mainstream consensus treats as non‑credible or unverified. Entries are limited to cases that rely on a named leaker/informant, leaked documents, or claimed direct evidence.
 
 * 1903 [Protocols of the Elders of Zion](https://encyclopedia.ushmm.org/content/en/article/protocols-of-the-elders-of-zion) antisemitic forgery purporting to document a Jewish plot for world domination at an alleged 1897 meeting
-* Late 1970s [FBI's Guy Hottel memo](https://www.fbi.gov/news/stories/ufos-and-the-guy-hottel-memo), dated 1950.03.22, was released; it relayed an uninvestigated claim of a saucer recovery before that date
 * 1984 [MJ-12 documents](https://en.wikipedia.org/wiki/Majestic_12#Documents) reached UFO researcher Jaime Shandera on an anonymous roll of film, including a purported 1952.11.18 briefing and a memo dated 1947.09.24 claiming Truman formed a secret UFO committee in 1947
 * 1989 [Bob Lazar](https://en.wikipedia.org/wiki/Bob_Lazar) claims he worked on flying saucers near Area 51 starting in 1988
 * 1996 [Robert Salas](https://en.wikipedia.org/wiki/Robert_Salas) realized 25 years later that the 1967 Malmstrom ICBM shutdown was caused by aliens
 * 1997 [Philip J. Corso – "The Day After Roswell"](https://en.wikipedia.org/wiki/Philip_J._Corso) claims he saw an alien body in 1947 and later helped reverse-engineer Roswell debris
+* 2011 [FBI's Guy Hottel memo](https://www.fbi.gov/news/stories/ufos-and-the-guy-hottel-memo) drew attention after the FBI Vault launched; the 1950 memo relays an uninvestigated secondhand claim that three saucers and their occupants had been recovered in New Mexico by then
 * 2016 [Pizzagate](https://en.wikipedia.org/wiki/Pizzagate) says the leaked Podesta emails encode revelations of a child-abuse cabal (alleged start undated)
 * 2017 [QAnon](https://en.wikipedia.org/wiki/QAnon) reported that Hillary Clinton would be arrested in 2017 as the Storm takes down the Cabal
 * 2017 [New York Times](https://www.nytimes.com/2017/12/16/us/politics/pentagon-program-ufo-harry-reid.html) revealed the "AATIP" Pentagon UFO study begun in 2007 and published Navy footage dating back to 2004
