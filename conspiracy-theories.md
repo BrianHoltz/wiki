@@ -5,76 +5,76 @@ Delta = number of years from genesis to definitive revelation/confirmation.
 Widely suspected, officially denied, but later confirmed.
 
 
-| Genesis | Revelation | Delta | Secret                                                                                                                                                                                                      |
-| --------- | ------------ | ------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| 1931    | 1932       | 1     | [Mukden Incident](https://en.wikipedia.org/wiki/Mukden_Incident): Japan's false flag pretext for invading Manchuria                                                                                         |
-| 1933    | 1960       | 27    | [Reichstag fire](https://en.wikipedia.org/wiki/Reichstag_fire): Nazi false flag                                                                                                                             |
-| 1934    | 1990       | 56    | [Cambridge Five](https://en.wikipedia.org/wiki/Cambridge_Five): British spies for Soviet Union                                                                                                              |
-| 1935    | 1957       | 22    | [Apalachin raid](https://en.wikipedia.org/wiki/Apalachin_meeting) ends FBI's ability to deny Mafia's existence                                                                                              |
-| 1939    | 1939       | 0     | [Gleiwitz incident](https://en.wikipedia.org/wiki/Gleiwitz_incident): German false flag pretext for invading Poland                                                                                         |
-| 1939    | 1939       | 0     | [Shelling of Mainila](https://en.wikipedia.org/wiki/Shelling_of_Mainila): Soviet false flag pretext for invading Finland                                                                                    |
-| 1942    | 1945       | 3     | [Final Solution](https://en.wikipedia.org/wiki/Final_Solution) to the Jewish Question                                                                                                                       |
+| Genesis | Revelation | Delta | Secret                                                                                                                                                                                                                                                                                                                                               |
+| ------- | ---------- | ----- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 1931    | 1932       | 1     | [Mukden Incident](https://en.wikipedia.org/wiki/Mukden_Incident): Japan's false flag pretext for invading Manchuria                                                                                                                                                                                                                                  |
+| 1933    | 1960       | 27    | [Reichstag fire](https://en.wikipedia.org/wiki/Reichstag_fire): Nazi false flag                                                                                                                                                                                                                                                                      |
+| 1934    | 1990       | 56    | [Cambridge Five](https://en.wikipedia.org/wiki/Cambridge_Five): British spies for Soviet Union                                                                                                                                                                                                                                                       |
+| 1935    | 1957       | 22    | [Apalachin raid](https://en.wikipedia.org/wiki/Apalachin_meeting) ends FBI's ability to deny Mafia's existence                                                                                                                                                                                                                                       |
+| 1939    | 1939       | 0     | [Gleiwitz incident](https://en.wikipedia.org/wiki/Gleiwitz_incident): German false flag pretext for invading Poland                                                                                                                                                                                                                                  |
+| 1939    | 1939       | 0     | [Shelling of Mainila](https://en.wikipedia.org/wiki/Shelling_of_Mainila): Soviet false flag pretext for invading Finland                                                                                                                                                                                                                             |
+| 1942    | 1945       | 3     | [Final Solution](https://en.wikipedia.org/wiki/Final_Solution) to the Jewish Question                                                                                                                                                                                                                                                                |
 | 1947    | 1994       | 47    | [Project Mogul](https://en.wikipedia.org/wiki/Project_Mogul): the 1947 weather-balloon account omitted the classified mission to detect Soviet nuclear tests; the Air Force identified Mogul as the [most likely source of the Roswell debris](https://www.govinfo.gov/content/pkg/GAOREPORTS-NSIAD-95-187/html/GAOREPORTS-NSIAD-95-187.htm) in 1994 |
-| 1948    | 1948       | 0     | [Lyndon Johnson Texas Senate election fraud](https://en.wikipedia.org/wiki/1948_United_States_Senate_election_in_Texas)                                                                                     |
-| 1953    | 1977       | 24    | [Operation Mockingbird](https://en.wikipedia.org/wiki/Operation_Mockingbird): CIA influence on U.S. media                                                                                                   |
-| 1953    | 2013       | 60    | [CIA false flag coup in Iran](https://en.wikipedia.org/wiki/1953_Iranian_coup_d%27%C3%A9tat)                                                                                                                |
-| 1954    | 1960       | 6     | [Lavon Affair](https://en.wikipedia.org/wiki/Lavon_Affair) - Israeli false flag bombings in Egypt                                                                                                           |
-| 1956    | 1975       | 19    | [COINTELPRO](https://en.wikipedia.org/wiki/COINTELPRO): FBI counterintelligence vs. MLK, Black Panthers, etc.                                                                                               |
-| 1962    | 1997       | 35    | [JFK infidelities and health problems](https://archive.nytimes.com/www.nytimes.com/books/97/11/30/reviews/971130.30powerst.md) covered up by mainstream media. cf. Ellen Rometsch, Bobby Baker, Quorum Club |
-| 1964    | 2005       | 41    | [Gulf of Tonkin incident](https://en.wikipedia.org/wiki/Gulf_of_Tonkin_incident): U.S. pretext for Vietnam war                                                                                              |
-| 1965    | 1985       | 20    | [MLK's infidelities](https://www.nytimes.com/1985/09/15/us/wiretaps-reveal-dr-king-feared-rebuff-on-nonviolence.md) documented by FBI wiretaps                                                              |
-| 1966    | 1969       | 3     | [Israeli nuclear weapons program](https://en.wikipedia.org/wiki/Nuclear_weapons_and_Israel#1963_standoff_between_Israel_and_United_States)                                                                  |
-| 1972    | 1974       | 2     | [CIA cover-up](https://en.wikipedia.org/wiki/Watergate_scandal) of White House-ordered DNC break-in                                                                                                         |
-| 1972    | 2005       | 33    | [Deep Throat](https://en.wikipedia.org/wiki/Deep_Throat_%28Watergate%29) Watergate informant                                                                                                                |
-| 1975    | 2008       | 33    | [Madoff Ponzi scheme](https://en.wikipedia.org/wiki/Madoff_investment_scandal)                                                                                                                              |
-| 1977    | 2002       | 25    | [North Korean abductions of Japanese citizens](https://en.wikipedia.org/wiki/North_Korean_abductions_of_Japanese_citizens)                                                                                  |
-| 1991    | 1998       | 7     | [Bill Clinton sexual harassment](https://en.wikipedia.org/wiki/Bill_Clinton_sexual_assault_and_misconduct_allegations)                                                                                     |
-| 1999    | 2006       | 7     | [Russian apartment bombings](https://en.wikipedia.org/wiki/1999_Russian_apartment_bombings): false flag for war with Chechnya                                                                               |
+| 1948    | 1948       | 0     | [Lyndon Johnson Texas Senate election fraud](https://en.wikipedia.org/wiki/1948_United_States_Senate_election_in_Texas)                                                                                                                                                                                                                              |
+| 1953    | 1977       | 24    | [Operation Mockingbird](https://en.wikipedia.org/wiki/Operation_Mockingbird): CIA influence on U.S. media                                                                                                                                                                                                                                            |
+| 1953    | 2013       | 60    | [CIA false flag coup in Iran](https://en.wikipedia.org/wiki/1953_Iranian_coup_d%27%C3%A9tat)                                                                                                                                                                                                                                                         |
+| 1954    | 1960       | 6     | [Lavon Affair](https://en.wikipedia.org/wiki/Lavon_Affair) - Israeli false flag bombings in Egypt                                                                                                                                                                                                                                                    |
+| 1956    | 1975       | 19    | [COINTELPRO](https://en.wikipedia.org/wiki/COINTELPRO): FBI counterintelligence vs. MLK, Black Panthers, etc.                                                                                                                                                                                                                                        |
+| 1962    | 1997       | 35    | [JFK infidelities and health problems](https://archive.nytimes.com/www.nytimes.com/books/97/11/30/reviews/971130.30powerst.md) covered up by mainstream media. cf. Ellen Rometsch, Bobby Baker, Quorum Club                                                                                                                                          |
+| 1964    | 2005       | 41    | [Gulf of Tonkin incident](https://en.wikipedia.org/wiki/Gulf_of_Tonkin_incident): U.S. pretext for Vietnam war                                                                                                                                                                                                                                       |
+| 1965    | 1985       | 20    | [MLK's infidelities](https://www.nytimes.com/1985/09/15/us/wiretaps-reveal-dr-king-feared-rebuff-on-nonviolence.md) documented by FBI wiretaps                                                                                                                                                                                                       |
+| 1966    | 1969       | 3     | [Israeli nuclear weapons program](https://en.wikipedia.org/wiki/Nuclear_weapons_and_Israel#1963_standoff_between_Israel_and_United_States)                                                                                                                                                                                                           |
+| 1972    | 1974       | 2     | [CIA cover-up](https://en.wikipedia.org/wiki/Watergate_scandal) of White House-ordered DNC break-in                                                                                                                                                                                                                                                  |
+| 1972    | 2005       | 33    | [Deep Throat](https://en.wikipedia.org/wiki/Deep_Throat_%28Watergate%29) Watergate informant                                                                                                                                                                                                                                                         |
+| 1975    | 2008       | 33    | [Madoff Ponzi scheme](https://en.wikipedia.org/wiki/Madoff_investment_scandal)                                                                                                                                                                                                                                                                       |
+| 1977    | 2002       | 25    | [North Korean abductions of Japanese citizens](https://en.wikipedia.org/wiki/North_Korean_abductions_of_Japanese_citizens)                                                                                                                                                                                                                           |
+| 1991    | 1998       | 7     | [Bill Clinton sexual harassment](https://en.wikipedia.org/wiki/Bill_Clinton_sexual_assault_and_misconduct_allegations)                                                                                                                                                                                                                               |
+| 1999    | 2006       | 7     | [Russian apartment bombings](https://en.wikipedia.org/wiki/1999_Russian_apartment_bombings): false flag for war with Chechnya                                                                                                                                                                                                                        |
 
 ## Exposed Untheorized Conspiracies
 
 Not widely suspected beforehand but later exposed.
 
 
-| Genesis | Revelation | Delta | Secret                                                                                                                                                                           |
-| --------- | ------------ | ------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| 1865    | 1865       | 0     | [Lincoln assassination conspiracy](https://en.wikipedia.org/wiki/Assassination_of_Abraham_Lincoln)                                                                               |
-| 1921    | 1922       | 1     | [Teapot Dome corruption](https://en.wikipedia.org/wiki/Teapot_Dome_scandal)                                                                                                      |
-| 1940    | 1967       | 27    | [Decryption of Japanese ciphers](https://en.wikipedia.org/wiki/Magic_%28cryptography%29)                                                                                         |
-| 1940    | 1975       | 35    | [Project SHAMROCK](https://en.wikipedia.org/wiki/Project_SHAMROCK): U.S. government telecommunications surveillance                                                              |
-| 1941    | 1974       | 33    | [Decryption of German Ultra cipher](https://en.wikipedia.org/wiki/Ultra_%28cryptography%29)                                                                                      |
-| 1943    | 1972       | 29    | [Colossus computer](https://en.wikipedia.org/wiki/Colossus_computer) used to decrypt German ciphers                                                                              |
-| 1943    | 1987       | 44    | [Venona project](https://en.wikipedia.org/wiki/Venona_project): U.S. decryption of Soviet communications                                                                         |
-| 1953    | 1975       | 22    | [MKUltra brainwashing](https://en.wikipedia.org/wiki/MKUltra)                                                                                                                    |
-| 1958    | 1992       | 34    | [Project Greek Island](https://en.wikipedia.org/wiki/Project_Greek_Island): secret Cold War relocation bunker for the U.S. Congress at The Greenbrier in West Virginia |
-| 1959    | 1975       | 16    | [Family Jewels](https://en.wikipedia.org/wiki/Family_Jewels_%28Central_Intelligence_Agency%29) - CIA assassination plots                                                         |
-| 1962    | 1997       | 35    | [Operation_Northwoods](https://en.wikipedia.org/wiki/Operation_Northwoods): rejected false flag against Cuba                                                                     |
-| 1966    | 1976       | 10    | [Operation Snow White](https://en.wikipedia.org/wiki/Operation_Snow_White) Scientology Operation to infiltrate U.S. govt                                                         |
+| Genesis | Revelation | Delta | Secret                                                                                                                                                                                                                                                                                                      |
+| ------- | ---------- | ----- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 1865    | 1865       | 0     | [Lincoln assassination conspiracy](https://en.wikipedia.org/wiki/Assassination_of_Abraham_Lincoln)                                                                                                                                                                                                          |
+| 1921    | 1922       | 1     | [Teapot Dome corruption](https://en.wikipedia.org/wiki/Teapot_Dome_scandal)                                                                                                                                                                                                                                 |
+| 1940    | 1967       | 27    | [Decryption of Japanese ciphers](https://en.wikipedia.org/wiki/Magic_%28cryptography%29)                                                                                                                                                                                                                    |
+| 1940    | 1975       | 35    | [Project SHAMROCK](https://en.wikipedia.org/wiki/Project_SHAMROCK): U.S. government telecommunications surveillance                                                                                                                                                                                         |
+| 1941    | 1974       | 33    | [Decryption of German Ultra cipher](https://en.wikipedia.org/wiki/Ultra_%28cryptography%29)                                                                                                                                                                                                                 |
+| 1943    | 1972       | 29    | [Colossus computer](https://en.wikipedia.org/wiki/Colossus_computer) used to decrypt German ciphers                                                                                                                                                                                                         |
+| 1943    | 1987       | 44    | [Venona project](https://en.wikipedia.org/wiki/Venona_project): U.S. decryption of Soviet communications                                                                                                                                                                                                    |
+| 1953    | 1975       | 22    | [MKUltra brainwashing](https://en.wikipedia.org/wiki/MKUltra)                                                                                                                                                                                                                                               |
+| 1958    | 1992       | 34    | [Project Greek Island](https://en.wikipedia.org/wiki/Project_Greek_Island): secret Cold War relocation bunker for the U.S. Congress at The Greenbrier in West Virginia                                                                                                                                      |
+| 1959    | 1975       | 16    | [Family Jewels](https://en.wikipedia.org/wiki/Family_Jewels_%28Central_Intelligence_Agency%29) - CIA assassination plots                                                                                                                                                                                    |
+| 1962    | 1997       | 35    | [Operation_Northwoods](https://en.wikipedia.org/wiki/Operation_Northwoods): rejected false flag against Cuba                                                                                                                                                                                                |
+| 1966    | 1976       | 10    | [Operation Snow White](https://en.wikipedia.org/wiki/Operation_Snow_White) Scientology Operation to infiltrate U.S. govt                                                                                                                                                                                    |
 | 1968    | 1975       | 7     | [Project Azorian](https://nsarchive2.gwu.edu/nukevault/ebb305/): the CIA recovered part of a Soviet submarine in 1974 under the cover of [deep-sea manganese mining aboard the Hughes Glomar Explorer](https://www.cia.gov/legacy/museum/exhibit/project-azorian/); the press exposed the operation in 1975 |
-| 1971    | 1984       | 13    | [Operation Ivy Bells](https://en.wikipedia.org/wiki/Operation_Ivy_Bells) - U.S. taps Soviet undersea cables                                                                      |
-| 1981    | 1986       | 5     | [Iran-Contra](https://en.wikipedia.org/wiki/Iran%E2%80%93Contra_affair) illegal arms sales                                                                                       |
-| 1982    | 1983       | 1     | [1982 Illinois gubernatorial election](https://en.wikipedia.org/wiki/1982_Illinois_elections#Convictions_for_fraud) - 100K fraudulent Democrat votes in Chicago, 58 convictions  |
-| 2004    | 2005       | 1     | [NY Times delays exposing warrantless wiretapping](https://www.npr.org/transcripts/312486719) until after 2004 election                                                          |
-| 2007    | 2013       | 6     | [PRISM](https://en.wikipedia.org/wiki/PRISM_%28surveillance_program%29), [XKeyscore](https://en.wikipedia.org/wiki/XKeyscore), etc. - internet & telecommunications surveillance |
+| 1971    | 1984       | 13    | [Operation Ivy Bells](https://en.wikipedia.org/wiki/Operation_Ivy_Bells) - U.S. taps Soviet undersea cables                                                                                                                                                                                                 |
+| 1981    | 1986       | 5     | [Iran-Contra](https://en.wikipedia.org/wiki/Iran%E2%80%93Contra_affair) illegal arms sales                                                                                                                                                                                                                  |
+| 1982    | 1983       | 1     | [1982 Illinois gubernatorial election](https://en.wikipedia.org/wiki/1982_Illinois_elections#Convictions_for_fraud) - 100K fraudulent Democrat votes in Chicago, 58 convictions                                                                                                                             |
+| 2004    | 2005       | 1     | [NY Times delays exposing warrantless wiretapping](https://www.npr.org/transcripts/312486719) until after 2004 election                                                                                                                                                                                     |
+| 2007    | 2013       | 6     | [PRISM](https://en.wikipedia.org/wiki/PRISM_%28surveillance_program%29), [XKeyscore](https://en.wikipedia.org/wiki/XKeyscore), etc. - internet & telecommunications surveillance                                                                                                                            |
 
 ## Exposed Secret Technology
 
 
-| Genesis | Revelation | Delta | Secret                                                                                                                            |
-| --------- | ------------ | ------- | ----------------------------------------------------------------------------------------------------------------------------------- |
-| 1940    | 1946       | 6     | [Radar cavity magnetron](https://en.wikipedia.org/wiki/Cavity_magnetron)                                                          |
-| 1942    | 1946       | 4     | [Norden bombsight](https://en.wikipedia.org/wiki/Norden_bombsight)                                                                |
-| 1943    | 1946       | 3     | [proximity fuse](https://en.wikipedia.org/wiki/Proximity_fuze)                                                                    |
-| 1941    | 1945       | 4     | [Manhattan Project](https://en.wikipedia.org/wiki/Manhattan_Project)                                                              |
-| 1941    | 1952       | 11    | [Thermonuclear bomb](https://en.wikipedia.org/wiki/Thermonuclear_weapon)                                                          |
+| Genesis | Revelation | Delta | Secret                                                                                                                                                                                                                                                                         |
+| ------- | ---------- | ----- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| 1940    | 1946       | 6     | [Radar cavity magnetron](https://en.wikipedia.org/wiki/Cavity_magnetron)                                                                                                                                                                                                       |
+| 1942    | 1946       | 4     | [Norden bombsight](https://en.wikipedia.org/wiki/Norden_bombsight)                                                                                                                                                                                                             |
+| 1943    | 1946       | 3     | [proximity fuse](https://en.wikipedia.org/wiki/Proximity_fuze)                                                                                                                                                                                                                 |
+| 1941    | 1945       | 4     | [Manhattan Project](https://en.wikipedia.org/wiki/Manhattan_Project)                                                                                                                                                                                                           |
+| 1941    | 1952       | 11    | [Thermonuclear bomb](https://en.wikipedia.org/wiki/Thermonuclear_weapon)                                                                                                                                                                                                       |
 | 1955    | 1960       | 5     | [U-2 spy plane](https://en.wikipedia.org/wiki/Lockheed_U-2): after the 1960 shootdown, the U.S. claimed it had lost a [weather-research plane over Turkey](https://history.state.gov/historicaldocuments/frus1958-60v10p1/d147); the Soviets revealed they had the pilot alive |
-| 1959    | 1978       | 19    | [CORONA/KEYHOLE spy satellites](https://en.wikipedia.org/wiki/CORONA_%28satellite%29)                                             |
-| 1962    | 1964       | 2     | [A-12/SR-71 spy plane](https://en.wikipedia.org/wiki/Lockheed_A-12)                                                               |
-| 1962    | 1977       | 15    | [neutron bomb](https://en.wikipedia.org/wiki/Neutron_bomb)                                                                        |
-| 1973    | 1977       | 4     | [public key cryptography](https://en.wikipedia.org/wiki/RSA_%28cryptosystem%29) was secretly invented 4yrs earlier by the UK govt |
-| 1978    | 1988       | 10    | [F-117 stealth attack fighter](https://en.wikipedia.org/wiki/Lockheed_F-117_Nighthawk)                                            |
-| 1981    | 1988       | 7     | [B-2 stealth bomber](https://en.wikipedia.org/wiki/Northrop_B-2_Spirit)                                                           |
-| 1985    | 2004       | 19    | [Printer tracking dots](https://en.wikipedia.org/wiki/Printer_tracking_dots)                                                      |
+| 1959    | 1978       | 19    | [CORONA/KEYHOLE spy satellites](https://en.wikipedia.org/wiki/CORONA_%28satellite%29)                                                                                                                                                                                          |
+| 1962    | 1964       | 2     | [A-12/SR-71 spy plane](https://en.wikipedia.org/wiki/Lockheed_A-12)                                                                                                                                                                                                            |
+| 1962    | 1977       | 15    | [neutron bomb](https://en.wikipedia.org/wiki/Neutron_bomb)                                                                                                                                                                                                                     |
+| 1973    | 1977       | 4     | [public key cryptography](https://en.wikipedia.org/wiki/RSA_%28cryptosystem%29) was secretly invented 4yrs earlier by the UK govt                                                                                                                                              |
+| 1978    | 1988       | 10    | [F-117 stealth attack fighter](https://en.wikipedia.org/wiki/Lockheed_F-117_Nighthawk)                                                                                                                                                                                         |
+| 1981    | 1988       | 7     | [B-2 stealth bomber](https://en.wikipedia.org/wiki/Northrop_B-2_Spirit)                                                                                                                                                                                                        |
+| 1985    | 2004       | 19    | [Printer tracking dots](https://en.wikipedia.org/wiki/Printer_tracking_dots)                                                                                                                                                                                                   |
 
 ## Unconfirmed Conspiracies
 
@@ -115,22 +115,15 @@ Widely suspected, long denied, never confirmed.
 * 2020 [COVID-19 as population control](https://en.wikipedia.org/wiki/COVID-19_misinformation#Population-control_scheme)
 * 2020 [U.S. POTUS election stolen](https://en.wikipedia.org/wiki/Attempts_to_overturn_the_2020_United_States_presidential_election#Conspiracy_theories)
 
-## Plain-Sight Conspiracies
-
-Alleged conspiracies for which the actions and actors are well-known but their secret motives and coordination are alleged.
-
-* 2020 COVID vaccines were questioned and delayed until Trump lost the election
-* 2020 U.S. media systematically downplayed Hunter Biden laptop and Tara Reade sexual assault stories
-
 ## Sudden Revelations
 
 
 | When | Which                                                                                                             | How      | Who                 | Way                | What                                                                  |
-| ------ | ------------------------------------------------------------------------------------------------------------------- | ---------- | --------------------- | -------------------- | ----------------------------------------------------------------------- |
+| ---- | ----------------------------------------------------------------------------------------------------------------- | -------- | ------------------- | ------------------ | --------------------------------------------------------------------- |
 | 1963 | [RSG-6 documents](https://en.wikipedia.org/wiki/Spies_for_Peace)                                                  | steal    | Spies for Peace     | pamphlet           | UK plans for post‑nuclear‑war governance                            |
 | 1971 | [FBI office](https://en.wikipedia.org/wiki/Citizens%27_Commission_to_Investigate_the_FBI)                         | steal    | Citizens Commission | WaPo               | COINTELPRO illegal surveillance                                       |
 | 1971 | [Pentagon Papers](https://en.wikipedia.org/wiki/Pentagon_Papers)                                                  | leak     | Ellsberg            | NY Times           | US deception in Vietnam War                                           |
-| 1972 | [Watergate coverup](https://en.wikipedia.org/wiki/Deep_Throat_%28Watergate%29)                                    | leak     | Felt                | WaPo               | White House connection & cover‑up, "follow the money"               |
+| 1972 | [Watergate coverup](https://en.wikipedia.org/wiki/Deep_Throat_%28Watergate%29)                                    | leak     | Felt                | WaPo               | White House connection & cover‑up, "follow the money"                |
 | 1972 | [Tuskegee syphilis study](https://en.wikipedia.org/wiki/Tuskegee_Syphilis_Study)                                  | disclose | Buxton              | AP                 | USPHS syphilis experiments on 400 Blacks                              |
 | 1973 | [White House tapes](https://en.wikipedia.org/wiki/Nixon_White_House_tapes)                                        | disclose | Butterfield         | Senate             | Nixon recording system                                                |
 | 1975 | [U.S. Intelligence abuses](https://en.wikipedia.org/wiki/Church_Committee)                                        | disclose | Church              | Senate             | MKUltra, COINTELPRO, SHAMROCK, Mockingbird, Family Jewels, Chile coup |
@@ -157,7 +150,7 @@ Alleged conspiracies for which the actions and actors are well-known but their s
 | 2016 | [Podesta emails](https://en.wikipedia.org/wiki/Podesta_emails)                                                    | hack     | GRU                 | WikiLeaks          | Clinton campaign communications                                       |
 | 2016 | [Soros, NATO emails](https://en.wikipedia.org/wiki/DCLeaks)                                                       | hack     | GRU                 | DCLeaks            | Soros Foundation, NATO general, Sen. McCain                           |
 | 2016 | [DNC emails](https://en.wikipedia.org/wiki/2016_Democratic_National_Committee_email_leak)                         | hack     | GRU                 | DCLeaks            | DNC bias against Sanders, etc.                                        |
-| 2016 | [Pegasus phone spyware](https://en.wikipedia.org/wiki/Pegasus_%28spyware%29)                                      | leak     | Mansoor             | Citizen Lab        | Israeli spyware targets activists & journalists                      |
+| 2016 | [Pegasus phone spyware](https://en.wikipedia.org/wiki/Pegasus_%28spyware%29)                                      | leak     | Mansoor             | Citizen Lab        | Israeli spyware targets activists & journalists                       |
 | 2017 | [Vault 7](https://en.wikipedia.org/wiki/Vault_7)                                                                  | leak     | Schulte             | WikiLeaks          | CIA cyber‑weapon tooling and capabilities                            |
 | 2017 | [China Cables](https://en.wikipedia.org/wiki/China_Cables)                                                        | leak     | Uyghurs             | ICIJ               | Xinjiang mass detention and surveillance operations                   |
 | 2017 | [Russia election interference](https://en.wikipedia.org/wiki/Reality_Winner)                                      | leak     | Winner              | Intercept          | NSA report on Russian hacking of US voting systems                    |
@@ -168,7 +161,7 @@ Alleged conspiracies for which the actions and actors are well-known but their s
 | 2021 | [Facebook Files](https://en.wikipedia.org/wiki/Frances_Haugen)                                                    | disclose | Haugen              | WSJ                | FB research on harm to teens and VIP exemptions                       |
 | 2021 | [Pandora Papers](https://en.wikipedia.org/wiki/Pandora_Papers)                                                    | leak     | ?                   | ICIJ               | Offshore secret holdings of world leaders                             |
 | 2022 | [Conti ransomware](https://en.wikipedia.org/wiki/Conti_%28ransomware%29)                                          | leak     | anonymous Ukrainian | Twitter            | Conti's operations and pro‑Russia statements                         |
-| 2022 | [FTX documents](https://en.wikipedia.org/wiki/FTX)                                                                | leak     | ?                   | Coindesk           | $100M in illegal contributions to Ds & Rs                              |
+| 2022 | [FTX documents](https://en.wikipedia.org/wiki/FTX)                                                                | leak     | ?                   | Coindesk           | $100M in illegal contributions to Ds & Rs                             |
 | 2022 | [Twitter Files](https://en.wikipedia.org/wiki/Twitter_Files)                                                      | leak     | Musk                | Substack           | Content‑moderation decisions, agency coordination                    |
 
 ## Alleged Sudden Revelations
@@ -178,51 +171,50 @@ These are high‑impact alleged revelations presented as insider disclosures, le
 * 1903 [The Protocols of the Elders of Zion](https://en.wikipedia.org/wiki/The_Protocols_of_the_Elders_of_Zion) Jewish global plans
 * 1950 [**The Hottel Memo**](https://vault.fbi.gov/UFO/UFO%20Part%201%20of%205/view): This **actual declassified FBI memo**, publicly available in the FBI Vault, describes the alleged recovery of three crashed flying saucers and "alien bodies" in New Mexico.
 * 1984 [Majestic 12 (MJ‑12)](https://en.wikipedia.org/wiki/Majestic_12) government committee to deal with aliens
-* 1989 [Bob Lazar S‑4 claims](https://en.wikipedia.org/wiki/Bob_Lazar) worked on flying saucers at area 51
+* 1989 [Bob Lazar S‑4 claims](https://en.wikipedia.org/wiki/Bob_Lazar) he worked on flying saucers at area 51
 * 1996 [Robert Salas](https://en.wikipedia.org/wiki/Robert_Salas) realized 25 years later that the 1967 Malmstrom ICBM shutdown was caused by aliens
 * 1997 [Philip J. Corso – "The Day After Roswell"](https://en.wikipedia.org/wiki/Philip_J._Corso) saw an alien body while reverse engineering Roswell UFO
-* 1997 [**Frank Kaufmann Roswell Eyewitness**](https://archive.seattletimes.com/archive/19970630/2547188/after-years-of-silence-roswell-witness-speaks-out): **Frank Kaufmann**, a named person and a former **civilian member of the 509th Bomb Group staff at Roswell**, came forward as an **eyewitness** who claimed to have personally seen the wreckage of the crashed craft and the dead alien bodies.
+* 1997 [**Frank Kaufmann Roswell Eyewitness**](https://archive.seattletimes.com/archive/19970630/2547188/after-years-of-silence-roswell-witness-speaks-out): **Frank Kaufmann**, a former **civilian member of the 509th Bomb Group staff at Roswell**, came forward as an **eyewitness** who claimed to have personally seen the wreckage of the crashed craft and the dead alien bodies.
 * 2016 [Pizzagate](https://en.wikipedia.org/wiki/Pizzagate) says the leaked Podesta emails encode revelations of a child-abuse Cabal
 * 2017 [QAnon ("Q" drops)](https://en.wikipedia.org/wiki/QAnon) reported that Hillary Clinton has been arrested as the Storm takes down the Cabal
 * 2023 [David Grusch](https://en.wikipedia.org/wiki/David_Grusch) says government possesses crashed UFOs and alien "biologics"
-
 
 ## Formerly Disbelieved Phenomena
 
 Delta is from the year the phenomenon was first seriously claimed/hypothesized to the year that the phenomenon was generally accepted as real.
 
 
-| Confirmed | Hypothesized | Delta | Phenomenon                            |
-| --------- | ------------ | ------| --------------------------------------|
-| 1638      | 1100         | 538   | Narwhal                               |
-| 1697      | 100          | 1597  | Black Swan                            |
-| 1776      | 1450         | 326   | Orangutan                             |
-| 1807      | 1794         | 13    | Meteorites are from space             |
-| 1815      | 79           | 1736  | Volcanic lightning                    |
-| 1830      | 1798         | 32    | Platypus                              |
-| 1857      | 1639         | 218   | Giant squid                           |
-| 1860      | 500BCE       | 2360  | Gorilla                               |
+| Confirmed | Hypothesized | Delta | Phenomenon                                |
+| --------- | ------------ | ----- | ----------------------------------------- |
+| 1638      | 1100         | 538   | Narwhal                                   |
+| 1697      | 100          | 1597  | Black Swan                                |
+| 1776      | 1450         | 326   | Orangutan                                 |
+| 1807      | 1794         | 13    | Meteorites are from space                 |
+| 1815      | 79           | 1736  | Volcanic lightning                        |
+| 1830      | 1798         | 32    | Platypus                                  |
+| 1857      | 1639         | 218   | Giant squid                               |
+| 1860      | 500BCE       | 2360  | Gorilla                                   |
 | 1870c     | 1847         | 23    | Hand contamination causes puerperal fever |
-| 1880c     | 1847         | 33    | Germs as disease agents               |
-| 1902      | 1887         | 15    | Okapi                                 |
-| 1930c     | 1898         | 32    | Filterable viruses as disease agents  |
-| 1956      | 1930         | 26    | Neutrinos                             |
-| 1971      | 1916         | 55    | Black holes                           |
-| 1974      | 1916         | 58    | Gravitational waves                   |
-| 1985      | 869          | 1116  | Earthquake lightning                  |
-| 1990      | 1925         | 65    | Sprites (upper atmospheric lightning) |
-| 1994      | 1969         | 25    | Huge black holes at galactic centers  |
-| 1995      | 1826         | 169   | Rogue waves                           |
-| 1997      | 1967         | 30    | Prions as disease agents              |
-| 2005      | 1982         | 23    | Helicobacter pylori as ulcer agents   |
-| 2012      | 1880         | 132   | Ball lightning                        |
-| 2012      | 1964         | 48    | Higgs boson                           |
+| 1880c     | 1847         | 33    | Germs as disease agents                   |
+| 1902      | 1887         | 15    | Okapi                                     |
+| 1930c     | 1898         | 32    | Filterable viruses as disease agents      |
+| 1956      | 1930         | 26    | Neutrinos                                 |
+| 1971      | 1916         | 55    | Black holes                               |
+| 1974      | 1916         | 58    | Gravitational waves                       |
+| 1985      | 869          | 1116  | Earthquake lightning                      |
+| 1990      | 1925         | 65    | Sprites (upper atmospheric lightning)     |
+| 1994      | 1969         | 25    | Huge black holes at galactic centers      |
+| 1995      | 1826         | 169   | Rogue waves                               |
+| 1997      | 1967         | 30    | Prions as disease agents                  |
+| 2005      | 1982         | 23    | Helicobacter pylori as ulcer agents       |
+| 2012      | 1880         | 132   | Ball lightning                            |
+| 2012      | 1964         | 48    | Higgs boson                               |
 
 ## Scientific Paradigm Shifts
 
 
 | Confirmed | Hypothesized | Delta | Theory                             |
-|-----------|--------------|-------|------------------------------------|
+| --------- | ------------ | ----- | ---------------------------------- |
 | 1964      | 1927         | 37    | Big Bang                           |
 | 1965      | 1915         | 50    | Plate tectonics                    |
 | 1980      | 1933         | 47    | Dark matter                        |
