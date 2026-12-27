@@ -155,6 +155,7 @@ Widely suspected, long denied, never confirmed.
 | 2017 | [China Cables](https://en.wikipedia.org/wiki/China_Cables)                                                        | leak     | Uyghurs             | ICIJ               | Xinjiang mass detention and surveillance operations                   |
 | 2017 | [Russia election interference](https://en.wikipedia.org/wiki/Reality_Winner)                                      | leak     | Winner              | Intercept          | NSA report on Russian hacking of US voting systems                    |
 | 2017 | [Paradise Papers](https://en.wikipedia.org/wiki/Paradise_Papers)                                                  | leak     | ?                   | ICIJ               | Offshore tax arrangements of corporations and individuals             |
+| 2017 | [Pentagon UFO study](https://en.wikipedia.org/wiki/Advanced_Aerospace_Threat_Identification_Program) | disclose | Cooper, Blumenthal, Kean | NY Times | Reported a previously undisclosed Pentagon study as AATIP; the Pentagon officially released [three Navy videos](https://en.wikipedia.org/wiki/Pentagon_UFO_videos) in 2020, confirming their military origin, not what they showed |
 | 2018 | [Cambridge Analytica data](https://en.wikipedia.org/wiki/Christopher_Wylie)                                       | disclose | Wylie               | Guardian           | Facebook data harvesting and political ad targeting                   |
 | 2019 | [Drone Papers](https://en.wikipedia.org/wiki/Daniel_Hale)                                                         | leak     | Hale                | Intercept          | Drone targeting and civilian casualties                               |
 | 2020 | [BlueLeaks data](https://en.wikipedia.org/wiki/BlueLeaks)                                                         | hack     | Anonymous           | DDoSecrets         | Law‑enforcement surveillance and misconduct                          |
@@ -176,7 +177,7 @@ These are high‑impact alleged revelations presented as insider disclosures, le
 * 1997 [Philip J. Corso – "The Day After Roswell"](https://en.wikipedia.org/wiki/Philip_J._Corso) claims he saw an alien body while reverse engineering a Roswell UFO
 * 2016 [Pizzagate](https://en.wikipedia.org/wiki/Pizzagate) says the leaked Podesta emails encode revelations of a child-abuse cabal
 * 2017 [QAnon](https://en.wikipedia.org/wiki/QAnon) reported that Hillary Clinton has been arrested as the Storm takes down the Cabal
-* 2023 [David Grusch](https://en.wikipedia.org/wiki/David_Grusch) says government possesses crashed UFOs and alien "biologics"
+* 2023 [David Grusch](https://oversight.house.gov/hearing/unidentified-anomalous-phenomena-implications-on-national-security-public-safety-and-government-transparency/) alleged a secret crash-retrieval and reverse-engineering program in reporting by Leslie Kean and Ralph Blumenthal, then told Congress of reported "nonhuman biologics"; he offered no public physical evidence
 
 ## Formerly Disbelieved Phenomena
 
