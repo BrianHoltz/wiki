@@ -172,14 +172,14 @@ Widely suspected, long denied, never confirmed.
 These are high‑impact alleged revelations presented as insider disclosures, leaked documents, or named whistleblower testimony but which mainstream consensus treats as non‑credible or unverified. Entries are limited to cases that rely on a named leaker/informant, leaked documents, or claimed direct evidence.
 
 * 1903 [Protocols of the Elders of Zion](https://encyclopedia.ushmm.org/content/en/article/protocols-of-the-elders-of-zion) purports to document a Jewish plot for world domination at an alleged 1897 meeting
+* 1979 [FBI's 1950 Guy Hottel memo](https://vault.fbi.gov/hottel_guy/Guy%20Hottel%20Part%2001%20%28Final%29/view) was an uninvestigated secondhand report of three recovered flying saucers and their occupants in New Mexico
 * 1984 [Majesctic-12 documents](https://en.wikipedia.org/wiki/Majestic_12#Documents) on an anonymous roll of film include a 1947 memo claiming Truman formed a secret UFO committee that year
 * 1989 [Bob Lazar](https://en.wikipedia.org/wiki/Bob_Lazar) claims he worked on flying saucers for a few months near Area 51 starting Dec 1988
-* 1996 [Robert Salas](https://en.wikipedia.org/wiki/Robert_Salas) realized 25 years later that the 1967 Malmstrom ICBM shutdown was caused by aliens
+* 1996 [Robert Salas](https://en.wikipedia.org/wiki/Robert_Salas) claims a UFO caused the 1967 Malmstrom ICBM shutdown
 * 1997 [Philip J. Corso – "The Day After Roswell"](https://en.wikipedia.org/wiki/Philip_J._Corso) claims he saw an alien body in 1947 and later helped reverse-engineer Roswell debris
-* 1979 [FBI's 1950 Guy Hottel memo](https://vault.fbi.gov/hottel_guy/Guy%20Hottel%20Part%2001%20%28Final%29/view) was an uninvestigated secondhand report of three recovered flying saucers and their occupants in New Mexico
 * 2016 [Pizzagate](https://en.wikipedia.org/wiki/Pizzagate) says the leaked Podesta emails encode revelations of a child-abuse Cabal
 * 2017 [QAnon](https://en.wikipedia.org/wiki/QAnon) reported that Hillary Clinton has been arrested as the Storm takes down the Cabal
-* 2017 [New York Times](https://www.nytimes.com/2017/12/16/us/politics/pentagon-program-ufo-harry-reid.html) revealed the "AATIP" Pentagon UFO study begun in 2007 and published 3 Navy UAP videos from 2004, 20??, 20??
+* 2017 [New York Times](https://www.nytimes.com/2017/12/16/us/politics/pentagon-program-ufo-harry-reid.html) revealed the "AATIP" Pentagon UFO study begun in 2007 and published two Navy UAP videos (FLIR1, 2004; GIMBAL, 2015); GOFAST (2015) became public in 2018
 * 2020 [Eric Davis](https://www.independent.co.uk/news/world/americas/us-politics/ufo-pentagon-statement-findings-vehicle-research-a9636481.html) told Kean and Blumenthal he had briefed the Pentagon on the retrieval of "off-world vehicles not made on this earth"; no start date given for the alleged retrievals
 * 2023 [David Grusch](https://oversight.house.gov/hearing/unidentified-anomalous-phenomena-implications-on-national-security-public-safety-and-government-transparency/) alleged a secret crash-retrieval and reverse-engineering program, involving "nonhuman biologics"; U.S. program start unspecified, with a separate [alleged 1933 recovery in Italy](https://www.theguardian.com/us-news/2023/jun/09/ufo-alien-vehicles-us-whistleblower-evidence-where-is-proof)
 
