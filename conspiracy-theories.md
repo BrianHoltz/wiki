@@ -177,11 +177,10 @@ These are high‑impact alleged revelations presented as insider disclosures, le
 * 1989 [Bob Lazar](https://en.wikipedia.org/wiki/Bob_Lazar) claims he worked on flying saucers at area 51
 * 1996 [Robert Salas](https://en.wikipedia.org/wiki/Robert_Salas) realized 25 years later that the 1967 Malmstrom ICBM shutdown was caused by aliens
 * 1997 [Philip J. Corso – "The Day After Roswell"](https://en.wikipedia.org/wiki/Philip_J._Corso) claims he saw an alien body while reverse engineering a Roswell UFO
-* 2007 [Kean and James Fox's UFO press conference](https://www.newyorker.com/magazine/2021/05/10/how-the-pentagon-started-taking-ufos-seriously) put pilots on record, including Parviz Jafari on the 1976 Tehran intercept and Ray Bowyer on two unidentified objects near Alderney
 * 2016 [Pizzagate](https://en.wikipedia.org/wiki/Pizzagate) says the leaked Podesta emails encode revelations of a child-abuse cabal
 * 2017 [QAnon](https://en.wikipedia.org/wiki/QAnon) reported that Hillary Clinton has been arrested as the Storm takes down the Cabal
 * 2017 [New York Times](https://www.nytimes.com/2017/12/16/us/politics/pentagon-program-ufo-harry-reid.html) revealed the "AATIP" Pentagon UFO study and published Navy videos of UAPs
-* 2020 [Leslie Kean and Ralph Blumenthal](https://www.newyorker.com/magazine/2021/05/10/how-the-pentagon-started-taking-ufos-seriously) reported briefing slides referring to off-world vehicles and crash retrievals; the slides did not establish that any such vehicles were recovered
+* 2020 [Eric Davis](https://www.independent.co.uk/news/world/americas/us-politics/ufo-pentagon-statement-findings-vehicle-research-a9636481.html) told Kean and Blumenthal he had briefed the Pentagon on the retrieval of "off-world vehicles not made on this earth"; no recovered craft was publicly shown
 * 2023 [David Grusch](https://oversight.house.gov/hearing/unidentified-anomalous-phenomena-implications-on-national-security-public-safety-and-government-transparency/) alleged a secret crash-retrieval and reverse-engineering program, involving "nonhuman biologics"
 
 ## Formerly Disbelieved Phenomena
