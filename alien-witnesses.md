@@ -45,6 +45,8 @@ Retired U.S. Air Force Security Forces. Appears in the film and is associated wi
 ### Robert Jacobs
 Retired U.S. Air Force officer associated with the “Big Sur” missile test case. Claims firsthand exposure to film evidence showing a UAP interacting with a missile test (eyewitness to records/media rather than open-sky observation).
 
+## Uncredentialed eyewitness insider
+
 ### Bob Lazar
 
 * [1988–1989](https://en.wikipedia.org/wiki/Bob_Lazar) Claims to have been employed as a "Senior Staff Physicist" at Sector 4 (S-4) near Groom Lake, Nevada.
@@ -53,8 +55,6 @@ Retired U.S. Air Force officer associated with the “Big Sur” missile test ca
 * [The Lazar Tape](https://www.youtube.com/watch?v=NoecOE2RKdk): Claims the craft was powered by an antimatter reactor using **Element 115** (Moscovium) to generate a "gravity wave" that bends space-time. Describes the "Sport Model" disc as being "made of a metallic substance similar in appearance and touch to liquid titanium" with no welding or seams.
 * Lazar is the primary source for the "S-4" reverse-engineering narrative. While he claims to be an insider, his credentials are unverified: MIT and Caltech have no record of his attendance, and Los Alamos National Laboratory phone books list him as a technician for a contractor (Kirk-Mayer), not a physicist. His only physical evidence, a W-2 form, lists a non-existent "Department of Naval Intelligence." His claims rely entirely on his own testimony without corroborated witnesses or leaked documentation.
 * Debunked on [Knowing Humans](http://blog.knowinghumans.net/2021/03/bob-lazars-2011-nobel-prize.md).
-
-## Uncredentialed eyewitness insider
 
 ### Emery Smith: alien autopsist
 
