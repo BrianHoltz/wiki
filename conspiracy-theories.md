@@ -169,19 +169,19 @@ Widely suspected, long denied, never confirmed.
 
 ## Alleged Sudden Revelations
 
-These are high‑impact alleged revelations presented as insider disclosures, leaked documents, or named whistleblower testimony but which mainstream consensus treats as non‑credible or unverified. Entries are limited to cases that rely on a named leaker/informant, leaked documents, or claimed direct evidence. Each bullet starts with the disclosure date and separately dates the earliest activity described in the claim, where known.
+These are high‑impact alleged revelations presented as insider disclosures, leaked documents, or named whistleblower testimony but which mainstream consensus treats as non‑credible or unverified. Entries are limited to cases that rely on a named leaker/informant, leaked documents, or claimed direct evidence.
 
-* 1903 publication: The forged [Protocols of the Elders of Zion](https://encyclopedia.ushmm.org/content/en/article/protocols-of-the-elders-of-zion) purport to record an 1897 meeting about a Jewish plot for world domination.
-* Late 1970s public release: The FBI released [Guy Hottel’s memo](https://www.fbi.gov/news/stories/ufos-and-the-guy-hottel-memo), dated 1950.03.22. It relayed an undated, secondhand claim that three flying saucers and their occupants had been recovered in New Mexico by then; the FBI did not investigate.
-* 1984 private disclosure: UFO researcher Jaime Shandera received an anonymous roll of film showing forged [MJ-12 documents](https://en.wikipedia.org/wiki/Majestic_12#Documents). A purported briefing dated 1952.11.18 cited a memo dated 1947.09.24 claiming Truman created the committee in 1947 to oversee UFO recovery. The documents were published in 1987.
-* 1989 interviews: [Bob Lazar](https://en.wikipedia.org/wiki/Bob_Lazar) claimed he began working on alien craft near Area 51 in 1988.
-* 1996 account: [Robert Salas](https://www.cbsnews.com/news/ex-air-force-personnel-ufos-deactivated-nukes/) attributed a 1967 Malmstrom missile shutdown to a UFO, citing a report from base security.
-* 1997 memoir: [Philip J. Corso – "The Day After Roswell"](https://en.wikipedia.org/wiki/Philip_J._Corso) claimed he saw an alien body in 1947 and later helped reverse-engineer technology from Roswell debris.
-* 2016 online claims: [Pizzagate](https://en.wikipedia.org/wiki/Pizzagate) promoters falsely claimed leaked Podesta emails exposed a child-abuse ring; no start year was established for the alleged activity.
-* 2017 posts: [QAnon](https://en.wikipedia.org/wiki/QAnon) falsely claimed Hillary Clinton’s arrest was imminent in 2017, as part of a supposed crackdown on a secret cabal.
-* 2017 reporting: The [New York Times](https://www.nytimes.com/2017/12/16/us/politics/pentagon-program-ufo-harry-reid.html) disclosed the Pentagon UFO study reported as AATIP, which began in 2007, and published Navy footage dating back to 2004. The footage did not establish an alien origin.
-* 2020 reporting: [Eric Davis](https://www.independent.co.uk/news/world/americas/us-politics/ufo-pentagon-statement-findings-vehicle-research-a9636481.html) said he had briefed the Pentagon that March on alleged retrievals of off-world vehicles. He gave no public start date for the alleged retrievals.
-* 2023 interviews and testimony: [David Grusch](https://oversight.house.gov/hearing/unidentified-anomalous-phenomena-implications-on-national-security-public-safety-and-government-transparency/) alleged a decades-long U.S. program to recover and reverse-engineer nonhuman craft. In a separate interview he cited an [alleged 1933 recovery by Italy](https://www.theguardian.com/us-news/2023/jun/09/ufo-alien-vehicles-us-whistleblower-evidence-where-is-proof), not a 1933 start date for the U.S. program.
+* 1903 [Protocols of the Elders of Zion](https://encyclopedia.ushmm.org/content/en/article/protocols-of-the-elders-of-zion) antisemitic forgery purporting to document a Jewish plot for world domination at an alleged 1897 meeting
+* Late 1970s [FBI's Guy Hottel memo](https://www.fbi.gov/news/stories/ufos-and-the-guy-hottel-memo), dated 1950.03.22, was released; it relayed an uninvestigated claim of a saucer recovery before that date
+* 1984 [MJ-12 documents](https://en.wikipedia.org/wiki/Majestic_12#Documents) reached UFO researcher Jaime Shandera on an anonymous roll of film, including a purported 1952.11.18 briefing and a memo dated 1947.09.24 claiming Truman formed a secret UFO committee in 1947
+* 1989 [Bob Lazar](https://en.wikipedia.org/wiki/Bob_Lazar) claims he worked on flying saucers near Area 51 starting in 1988
+* 1996 [Robert Salas](https://en.wikipedia.org/wiki/Robert_Salas) realized 25 years later that the 1967 Malmstrom ICBM shutdown was caused by aliens
+* 1997 [Philip J. Corso – "The Day After Roswell"](https://en.wikipedia.org/wiki/Philip_J._Corso) claims he saw an alien body in 1947 and later helped reverse-engineer Roswell debris
+* 2016 [Pizzagate](https://en.wikipedia.org/wiki/Pizzagate) says the leaked Podesta emails encode revelations of a child-abuse cabal (alleged start undated)
+* 2017 [QAnon](https://en.wikipedia.org/wiki/QAnon) reported that Hillary Clinton would be arrested in 2017 as the Storm takes down the Cabal
+* 2017 [New York Times](https://www.nytimes.com/2017/12/16/us/politics/pentagon-program-ufo-harry-reid.html) revealed the "AATIP" Pentagon UFO study begun in 2007 and published Navy footage dating back to 2004
+* 2020 [Eric Davis](https://www.independent.co.uk/news/world/americas/us-politics/ufo-pentagon-statement-findings-vehicle-research-a9636481.html) told Kean and Blumenthal he had briefed the Pentagon on the retrieval of "off-world vehicles not made on this earth"; no start date given for the alleged retrievals
+* 2023 [David Grusch](https://oversight.house.gov/hearing/unidentified-anomalous-phenomena-implications-on-national-security-public-safety-and-government-transparency/) alleged a secret crash-retrieval and reverse-engineering program, involving "nonhuman biologics"; U.S. program start unspecified, with a separate [alleged 1933 recovery in Italy](https://www.theguardian.com/us-news/2023/jun/09/ufo-alien-vehicles-us-whistleblower-evidence-where-is-proof)
 
 ## Formerly Disbelieved Phenomena
 
