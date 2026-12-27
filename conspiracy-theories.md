@@ -175,7 +175,7 @@ These are high‑impact alleged revelations presented as insider disclosures, le
 * 1979 [FBI's 1950 Guy Hottel memo](https://vault.fbi.gov/hottel_guy/Guy%20Hottel%20Part%2001%20%28Final%29/view) was an uninvestigated secondhand report of three recovered flying saucers and their occupants in New Mexico
 * 1984 [Majesctic-12 documents](https://en.wikipedia.org/wiki/Majestic_12#Documents) on an anonymous roll of film include a 1947 memo claiming Truman formed a secret UFO committee that year
 * 1989 [Bob Lazar](https://en.wikipedia.org/wiki/Bob_Lazar) claims he worked on flying saucers for a few months near Area 51 starting Dec 1988
-* 1996 [Robert Salas](https://www.nicap.org/reports/malmstrom67-2.htm) first claims the 1967 Malmstrom ICBM shutdown was caused by a UFO (first reported in 19NN by a guard)
+* 1996 [Robert Salas](https://www.nicap.org/reports/malmstrom67-2.htm) first claims the 1967 Malmstrom ICBM shutdown was caused by a UFO (a guard reportedly told Salas of the UFO in 1967)
 * 1997 [Philip J. Corso – "The Day After Roswell"](https://www.govexec.com/federal-news/1997/06/the-senator-and-the-ufos/3223/) claims, in a memoir timed for Roswell’s 50th anniversary, that he saw an alien body in 1947 and helped reverse-engineer Roswell debris in the early 1960s
 * 2016 [Pizzagate](https://en.wikipedia.org/wiki/Pizzagate) says the leaked Podesta emails encode revelations of a child-abuse Cabal
 * 2017 [QAnon](https://en.wikipedia.org/wiki/QAnon) reported that Hillary Clinton has been arrested as the Storm takes down the Cabal
