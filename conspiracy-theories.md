@@ -172,11 +172,11 @@ Widely suspected, long denied, never confirmed.
 These are high‑impact alleged revelations presented as insider disclosures, leaked documents, or named whistleblower testimony but which mainstream consensus treats as non‑credible or unverified. Entries are limited to cases that rely on a named leaker/informant, leaked documents, or claimed direct evidence.
 
 * 1903 [Protocols of the Elders of Zion](https://encyclopedia.ushmm.org/content/en/article/protocols-of-the-elders-of-zion) purports to document a Jewish plot for world domination at an alleged 1897 meeting
+* By 1979 the FBI had released [Guy Hottel's 1950 memo](https://www.fbi.gov/news/stories/ufos-and-the-guy-hottel-memo), an uninvestigated secondhand report of three recovered flying saucers and their occupants in New Mexico
 * 1984 [Majesctic-12 documents](https://en.wikipedia.org/wiki/Majestic_12#Documents) on an anonymous roll of film include a 1947 memo claiming Truman formed a secret UFO committee that year
-* 1989 [Bob Lazar](https://en.wikipedia.org/wiki/Bob_Lazar) claims he worked on flying saucers near Area 51 starting in 1988
+* 1989 [Bob Lazar](https://en.wikipedia.org/wiki/Bob_Lazar#Area_51) told KLAS he had worked on flying saucers at S-4 near Area 51 in 1988-1989
 * 1996 [Robert Salas](https://en.wikipedia.org/wiki/Robert_Salas) realized 25 years later that the 1967 Malmstrom ICBM shutdown was caused by aliens
-* 1997 [Philip J. Corso – "The Day After Roswell"](https://en.wikipedia.org/wiki/Philip_J._Corso) claims he saw an alien body in 1947 and later helped reverse-engineer Roswell debris
-* 1950 [FBI's 1950 Guy Hottel memo](https://vault.fbi.gov/hottel_guy/Guy%20Hottel%20Part%2001%20%28Final%29/view) was an uninvestigated secondhand report of three recovered flying saucers and their occupants in New Mexico
+* 1997 [Philip J. Corso published *The Day After Roswell*](https://en.wikipedia.org/wiki/The_Day_After_Roswell), claiming he saw an alien body in 1947 and helped reverse-engineer Roswell debris in the early 1960s
 * 2016 [Pizzagate](https://en.wikipedia.org/wiki/Pizzagate) says the leaked Podesta emails encode revelations of a child-abuse cabal
 * 2016 [Pizzagate](https://en.wikipedia.org/wiki/Pizzagate) says the leaked Podesta emails encode revelations of a child-abuse cabal (alleged start undated)
 * 2017 [QAnon](https://en.wikipedia.org/wiki/QAnon) reported that Hillary Clinton has been arrested as the Storm takes down the Cabal
