@@ -177,6 +177,7 @@ These are high‑impact alleged revelations presented as insider disclosures, le
 * 1997 [Philip J. Corso – "The Day After Roswell"](https://en.wikipedia.org/wiki/Philip_J._Corso) claims he saw an alien body while reverse engineering a Roswell UFO
 * 2016 [Pizzagate](https://en.wikipedia.org/wiki/Pizzagate) says the leaked Podesta emails encode revelations of a child-abuse cabal
 * 2017 [QAnon](https://en.wikipedia.org/wiki/QAnon) reported that Hillary Clinton has been arrested as the Storm takes down the Cabal
+* 2017 [Leslie Kean and New York Times coauthors](https://www.nytimes.com/2017/12/16/us/politics/unidentified-flying-object-navy.html) reported Navy pilot David Fravor's account of a white "Tic Tac" object that he said accelerated away during a 2004 encounter; its origin was not established
 * 2023 [David Grusch](https://oversight.house.gov/hearing/unidentified-anomalous-phenomena-implications-on-national-security-public-safety-and-government-transparency/) alleged a secret crash-retrieval and reverse-engineering program in reporting by Leslie Kean and Ralph Blumenthal, then told Congress of reported "nonhuman biologics"; he offered no public physical evidence
 
 ## Formerly Disbelieved Phenomena
