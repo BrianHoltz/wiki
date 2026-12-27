@@ -174,7 +174,6 @@ These are high‑impact alleged revelations presented as insider disclosures, le
 * 1989 [Bob Lazar](https://en.wikipedia.org/wiki/Bob_Lazar) claims he worked on flying saucers at area 51
 * 1996 [Robert Salas](https://en.wikipedia.org/wiki/Robert_Salas) realized 25 years later that the 1967 Malmstrom ICBM shutdown was caused by aliens
 * 1997 [Philip J. Corso – "The Day After Roswell"](https://en.wikipedia.org/wiki/Philip_J._Corso) claims he saw an alien body while reverse engineering a Roswell UFO
-* 1997 [Frank Kaufmann](https://archive.seattletimes.com/archive/19970630/2547188/after-years-of-silence-roswell-witness-speaks-out) claimed he saw wreckage and alien bodies at Roswell; [investigator Kevin Randle later reported](https://kevinrandle.blogspot.com/2005/04/roswell-witnesses.html) that Kaufmann forged records of his military experience
 * 2016 [Pizzagate](https://en.wikipedia.org/wiki/Pizzagate) says the leaked Podesta emails encode revelations of a child-abuse cabal
 * 2017 [QAnon](https://en.wikipedia.org/wiki/QAnon) reported that Hillary Clinton has been arrested as the Storm takes down the Cabal
 * 2023 [David Grusch](https://en.wikipedia.org/wiki/David_Grusch) says government possesses crashed UFOs and alien "biologics"
